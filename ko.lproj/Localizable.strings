@@ -94,3 +94,7 @@
 "edit.field.reference" = "Payment Reference";
 "edit.button.advanced" = "Advanced Settings";
 "edit.button.generate" = "Generate QR Code";
+"edit.button.save_as_new" = "새 임시 저장으로 저장";
+"edit.alert.save_new.title" = "새 임시 저장으로 저장";
+"edit.alert.save_new.message" = "새 임시 저장의 이름을 입력하세요";
+"edit.alert.save_new.placeholder" = "임시 저장 이름";

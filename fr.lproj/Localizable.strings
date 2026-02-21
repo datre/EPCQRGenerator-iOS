@@ -94,3 +94,7 @@
 "edit.field.reference" = "Référence de paiement";
 "edit.button.advanced" = "Paramètres avancés";
 "edit.button.generate" = "Générer le QR code";
+"edit.button.save_as_new" = "Enregistrer comme nouveau brouillon";
+"edit.alert.save_new.title" = "Enregistrer comme nouveau brouillon";
+"edit.alert.save_new.message" = "Entrez un nom pour le nouveau brouillon";
+"edit.alert.save_new.placeholder" = "Nom du brouillon";

@@ -94,3 +94,7 @@
 "edit.field.reference" = "Mokėjimo paskirtis";
 "edit.button.advanced" = "Išplėstiniai nustatymai";
 "edit.button.generate" = "Generuoti QR kodą";
+"edit.button.save_as_new" = "Išsaugoti kaip naują juodraštį";
+"edit.alert.save_new.title" = "Išsaugoti kaip naują juodraštį";
+"edit.alert.save_new.message" = "Įveskite naujo juodraščio pavadinimą";
+"edit.alert.save_new.placeholder" = "Juodraščio pavadinimas";

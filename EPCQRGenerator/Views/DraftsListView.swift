@@ -145,11 +145,13 @@ struct DraftRow: View {
 struct EditDraftView: View {
     @Environment(\.dismiss) var dismiss
     @EnvironmentObject var draftManager: DraftManager
-    
+
     let originalDraft: PaymentDraft
     @State private var draft: PaymentDraft
     @State private var showingQRCode = false
     @State private var showingAdvanced = false
+    @State private var showingSaveAsNew = false
+    @State private var newDraftName = ""
     @State private var ibanFormatted: String
     
     init(originalDraft: PaymentDraft) {
@@ -259,15 +261,26 @@ struct EditDraftView: View {
             }
             
             ToolbarItem(placement: .navigationBarTrailing) {
-                Button(NSLocalizedString("edit.button.save", comment: "")) {
-                    draftManager.updateDraft(draft)
-                    dismiss()
-                    
-                    // Haptic feedback
-                    let generator = UINotificationFeedbackGenerator()
-                    generator.notificationOccurred(.success)
+                Menu {
+                    Button(action: {
+                        draftManager.updateDraft(draft)
+                        dismiss()
+                        let generator = UINotificationFeedbackGenerator()
+                        generator.notificationOccurred(.success)
+                    }) {
+                        Label(NSLocalizedString("edit.button.save", comment: ""), systemImage: "square.and.arrow.down")
+                    }
+
+                    Button(action: {
+                        newDraftName = draft.name
+                        showingSaveAsNew = true
+                    }) {
+                        Label(NSLocalizedString("edit.button.save_as_new", comment: ""), systemImage: "doc.badge.plus")
+                    }
+                } label: {
+                    Text(NSLocalizedString("edit.button.save", comment: ""))
+                        .fontWeight(.semibold)
                 }
-                .fontWeight(.semibold)
                 .disabled(!canGenerateQR)
             }
         }
@@ -278,6 +291,20 @@ struct EditDraftView: View {
             NavigationView {
                 AdvancedPaymentView(draft: $draft)
             }
+        }
+        .alert(NSLocalizedString("edit.alert.save_new.title", comment: ""), isPresented: $showingSaveAsNew) {
+            TextField(NSLocalizedString("edit.alert.save_new.placeholder", comment: ""), text: $newDraftName)
+            Button(NSLocalizedString("simple.alert.save.cancel", comment: ""), role: .cancel) { }
+            Button(NSLocalizedString("simple.alert.save.confirm", comment: "")) {
+                var newDraft = draft
+                newDraft.id = UUID()
+                newDraft.name = newDraftName.isEmpty ? draft.name : newDraftName
+                draftManager.addDraft(newDraft)
+                let generator = UINotificationFeedbackGenerator()
+                generator.notificationOccurred(.success)
+            }
+        } message: {
+            Text(NSLocalizedString("edit.alert.save_new.message", comment: ""))
         }
     }
 }

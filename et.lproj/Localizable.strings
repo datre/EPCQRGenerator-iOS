@@ -94,3 +94,7 @@
 "edit.field.reference" = "Makse viide";
 "edit.button.advanced" = "Täpsemad seaded";
 "edit.button.generate" = "Genereeri QR-kood";
+"edit.button.save_as_new" = "Salvesta uue mustandina";
+"edit.alert.save_new.title" = "Salvesta uue mustandina";
+"edit.alert.save_new.message" = "Sisestage uue mustandi nimi";
+"edit.alert.save_new.placeholder" = "Mustandi nimi";

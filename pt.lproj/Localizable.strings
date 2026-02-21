@@ -94,3 +94,7 @@
 "edit.field.reference" = "Referência de pagamento";
 "edit.button.advanced" = "Definições avançadas";
 "edit.button.generate" = "Gerar código QR";
+"edit.button.save_as_new" = "Guardar como novo rascunho";
+"edit.alert.save_new.title" = "Guardar como novo rascunho";
+"edit.alert.save_new.message" = "Insira um nome para o novo rascunho";
+"edit.alert.save_new.placeholder" = "Nome do rascunho";

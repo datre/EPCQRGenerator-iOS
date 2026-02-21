@@ -94,3 +94,7 @@
 "edit.field.reference" = "Референция на плащането";
 "edit.button.advanced" = "Разширени настройки";
 "edit.button.generate" = "Генерирай QR код";
+"edit.button.save_as_new" = "Запази като нов черновик";
+"edit.alert.save_new.title" = "Запази като нов черновик";
+"edit.alert.save_new.message" = "Въведете име за новия черновик";
+"edit.alert.save_new.placeholder" = "Име на черновика";

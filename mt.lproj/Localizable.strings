@@ -94,3 +94,7 @@
 "edit.field.reference" = "Referenza tal-ħlas";
 "edit.button.advanced" = "Settings avvanzati";
 "edit.button.generate" = "Ġenera kodiċi QR";
+"edit.button.save_as_new" = "Issejvja bħala abbozz ġdid";
+"edit.alert.save_new.title" = "Issejvja bħala abbozz ġdid";
+"edit.alert.save_new.message" = "Daħħal isem għall-abbozz ġdid";
+"edit.alert.save_new.placeholder" = "Isem l-abbozz";

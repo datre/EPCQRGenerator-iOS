@@ -94,3 +94,7 @@
 "edit.field.reference" = "Referensi Pembayaran";
 "edit.button.advanced" = "Pengaturan Lanjutan";
 "edit.button.generate" = "Buat Kode QR";
+"edit.button.save_as_new" = "Simpan sebagai Draf Baru";
+"edit.alert.save_new.title" = "Simpan sebagai Draf Baru";
+"edit.alert.save_new.message" = "Masukkan nama untuk draf baru";
+"edit.alert.save_new.placeholder" = "Nama Draf";

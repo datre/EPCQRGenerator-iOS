@@ -94,3 +94,7 @@
 "edit.field.reference" = "Betalingsreferentie";
 "edit.button.advanced" = "Geavanceerde instellingen";
 "edit.button.generate" = "QR-code genereren";
+"edit.button.save_as_new" = "Opslaan als nieuw concept";
+"edit.alert.save_new.title" = "Opslaan als nieuw concept";
+"edit.alert.save_new.message" = "Voer een naam in voor het nieuwe concept";
+"edit.alert.save_new.placeholder" = "Conceptnaam";

@@ -94,3 +94,7 @@
 "edit.field.reference" = "Maksājuma atsauce";
 "edit.button.advanced" = "Papildu iestatījumi";
 "edit.button.generate" = "Ģenerēt QR kodu";
+"edit.button.save_as_new" = "Saglabāt kā jaunu melnrakstu";
+"edit.alert.save_new.title" = "Saglabāt kā jaunu melnrakstu";
+"edit.alert.save_new.message" = "Ievadiet nosaukumu jaunajam melnrakstam";
+"edit.alert.save_new.placeholder" = "Melnraksta nosaukums";

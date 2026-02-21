@@ -94,3 +94,7 @@
 "edit.field.reference" = "Causale";
 "edit.button.advanced" = "Impostazioni avanzate";
 "edit.button.generate" = "Genera codice QR";
+"edit.button.save_as_new" = "Salva come nuova bozza";
+"edit.alert.save_new.title" = "Salva come nuova bozza";
+"edit.alert.save_new.message" = "Inserisci un nome per la nuova bozza";
+"edit.alert.save_new.placeholder" = "Nome bozza";

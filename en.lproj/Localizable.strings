@@ -94,3 +94,7 @@
 "edit.field.reference" = "Payment Reference";
 "edit.button.advanced" = "Advanced Settings";
 "edit.button.generate" = "Generate QR Code";
+"edit.button.save_as_new" = "Save as New Draft";
+"edit.alert.save_new.title" = "Save as New Draft";
+"edit.alert.save_new.message" = "Enter a name for the new draft";
+"edit.alert.save_new.placeholder" = "Draft Name";

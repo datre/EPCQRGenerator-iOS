@@ -94,3 +94,7 @@
 "edit.field.reference" = "Referenca plaćanja";
 "edit.button.advanced" = "Napredne postavke";
 "edit.button.generate" = "Generiraj QR kod";
+"edit.button.save_as_new" = "Spremi kao novi nacrt";
+"edit.alert.save_new.title" = "Spremi kao novi nacrt";
+"edit.alert.save_new.message" = "Unesite naziv za novi nacrt";
+"edit.alert.save_new.placeholder" = "Naziv nacrta";

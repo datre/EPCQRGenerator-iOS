@@ -94,3 +94,7 @@
 "edit.field.reference" = "Maksuviite";
 "edit.button.advanced" = "Lisäasetukset";
 "edit.button.generate" = "Luo QR-koodi";
+"edit.button.save_as_new" = "Tallenna uutena luonnoksena";
+"edit.alert.save_new.title" = "Tallenna uutena luonnoksena";
+"edit.alert.save_new.message" = "Anna uudelle luonnokselle nimi";
+"edit.alert.save_new.placeholder" = "Luonnoksen nimi";

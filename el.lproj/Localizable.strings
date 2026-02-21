@@ -94,3 +94,7 @@
 "edit.field.reference" = "Αιτιολογία πληρωμής";
 "edit.button.advanced" = "Σύνθετες ρυθμίσεις";
 "edit.button.generate" = "Δημιουργία QR κωδικού";
+"edit.button.save_as_new" = "Αποθήκευση ως νέο προσχέδιο";
+"edit.alert.save_new.title" = "Αποθήκευση ως νέο προσχέδιο";
+"edit.alert.save_new.message" = "Εισάγετε ένα όνομα για το νέο προσχέδιο";
+"edit.alert.save_new.placeholder" = "Όνομα προσχεδίου";

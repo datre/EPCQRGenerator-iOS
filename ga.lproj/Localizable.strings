@@ -94,3 +94,7 @@
 "edit.field.reference" = "Tagairt íocaíochta";
 "edit.button.advanced" = "Socruithe casta";
 "edit.button.generate" = "Gin cód QR";
+"edit.button.save_as_new" = "Sábháil mar dhréacht nua";
+"edit.alert.save_new.title" = "Sábháil mar dhréacht nua";
+"edit.alert.save_new.message" = "Iontráil ainm don dréacht nua";
+"edit.alert.save_new.placeholder" = "Ainm an dréachta";

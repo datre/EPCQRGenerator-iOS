@@ -94,3 +94,7 @@
 "edit.field.reference" = "Reference platby";
 "edit.button.advanced" = "Rozšířená nastavení";
 "edit.button.generate" = "Generovat QR kód";
+"edit.button.save_as_new" = "Uložit jako nový návrh";
+"edit.alert.save_new.title" = "Uložit jako nový návrh";
+"edit.alert.save_new.message" = "Zadejte název nového návrhu";
+"edit.alert.save_new.placeholder" = "Název návrhu";

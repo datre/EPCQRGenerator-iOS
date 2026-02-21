@@ -94,3 +94,7 @@
 "edit.field.reference" = "Betalningsreferens";
 "edit.button.advanced" = "Avancerade inställningar";
 "edit.button.generate" = "Generera QR-kod";
+"edit.button.save_as_new" = "Spara som nytt utkast";
+"edit.alert.save_new.title" = "Spara som nytt utkast";
+"edit.alert.save_new.message" = "Ange ett namn för det nya utkastet";
+"edit.alert.save_new.placeholder" = "Utkastets namn";

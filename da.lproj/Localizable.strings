@@ -94,3 +94,7 @@
 "edit.field.reference" = "Betalingsreference";
 "edit.button.advanced" = "Avancerede indstillinger";
 "edit.button.generate" = "Generer QR-kode";
+"edit.button.save_as_new" = "Gem som nyt udkast";
+"edit.alert.save_new.title" = "Gem som nyt udkast";
+"edit.alert.save_new.message" = "Indtast et navn til det nye udkast";
+"edit.alert.save_new.placeholder" = "Udkastets navn";

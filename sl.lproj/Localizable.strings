@@ -94,3 +94,7 @@
 "edit.field.reference" = "Sklic plačila";
 "edit.button.advanced" = "Napredne nastavitve";
 "edit.button.generate" = "Ustvari QR kodo";
+"edit.button.save_as_new" = "Shrani kot nov osnutek";
+"edit.alert.save_new.title" = "Shrani kot nov osnutek";
+"edit.alert.save_new.message" = "Vnesite ime za novi osnutek";
+"edit.alert.save_new.placeholder" = "Ime osnutka";

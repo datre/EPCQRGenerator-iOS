@@ -94,3 +94,7 @@
 "edit.field.reference" = "Tytuł płatności";
 "edit.button.advanced" = "Ustawienia zaawansowane";
 "edit.button.generate" = "Generuj kod QR";
+"edit.button.save_as_new" = "Zapisz jako nowy szkic";
+"edit.alert.save_new.title" = "Zapisz jako nowy szkic";
+"edit.alert.save_new.message" = "Wprowadź nazwę dla nowego szkicu";
+"edit.alert.save_new.placeholder" = "Nazwa szkicu";

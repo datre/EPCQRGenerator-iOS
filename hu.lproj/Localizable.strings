@@ -94,3 +94,7 @@
 "edit.field.reference" = "Fizetési hivatkozás";
 "edit.button.advanced" = "Speciális beállítások";
 "edit.button.generate" = "QR-kód létrehozása";
+"edit.button.save_as_new" = "Mentés új piszkozatként";
+"edit.alert.save_new.title" = "Mentés új piszkozatként";
+"edit.alert.save_new.message" = "Adjon nevet az új piszkozatnak";
+"edit.alert.save_new.placeholder" = "Piszkozat neve";

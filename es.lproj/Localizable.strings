@@ -94,3 +94,7 @@
 "edit.field.reference" = "Concepto del pago";
 "edit.button.advanced" = "Configuración avanzada";
 "edit.button.generate" = "Generar código QR";
+"edit.button.save_as_new" = "Guardar como nuevo borrador";
+"edit.alert.save_new.title" = "Guardar como nuevo borrador";
+"edit.alert.save_new.message" = "Introduce un nombre para el nuevo borrador";
+"edit.alert.save_new.placeholder" = "Nombre del borrador";

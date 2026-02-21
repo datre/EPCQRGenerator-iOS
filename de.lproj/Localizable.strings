@@ -94,3 +94,7 @@
 "edit.field.reference" = "Verwendungszweck";
 "edit.button.advanced" = "Erweiterte Einstellungen";
 "edit.button.generate" = "QR-Code generieren";
+"edit.button.save_as_new" = "Als neuen Entwurf speichern";
+"edit.alert.save_new.title" = "Als neuen Entwurf speichern";
+"edit.alert.save_new.message" = "Geben Sie einen Namen für den neuen Entwurf ein";
+"edit.alert.save_new.placeholder" = "Entwurfsname";

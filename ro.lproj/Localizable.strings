@@ -94,3 +94,7 @@
 "edit.field.reference" = "Referință plată";
 "edit.button.advanced" = "Setări avansate";
 "edit.button.generate" = "Generează cod QR";
+"edit.button.save_as_new" = "Salvați ca schiță nouă";
+"edit.alert.save_new.title" = "Salvați ca schiță nouă";
+"edit.alert.save_new.message" = "Introduceți un nume pentru noua schiță";
+"edit.alert.save_new.placeholder" = "Numele schiței";
