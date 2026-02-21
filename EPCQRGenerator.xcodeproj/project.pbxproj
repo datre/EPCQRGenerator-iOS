@@ -21,20 +21,9 @@
 		AA000001000000C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = BB0000010000010 /* Localizable.strings */; };
 /* End PBXBuildFile section */
 
-/* Begin PBXContainerItemProxy section */
-		33E0A0452F4A3CA5002DC174 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = HH0000010000001 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = FF0000010000001;
-			remoteInfo = EPCQRGenerator;
-		};
-/* End PBXContainerItemProxy section */
-
 /* Begin PBXFileReference section */
 		33E0A0292F4A339B002DC174 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = id.lproj/Localizable.strings; sourceTree = "<group>"; };
 		33E0A02A2F4A33AC002DC174 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
-		33E0A0412F4A3CA5002DC174 /* EPCQRGeneratorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EPCQRGeneratorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BB0000010000001 /* EPCQRGeneratorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPCQRGeneratorApp.swift; sourceTree = "<group>"; };
 		BB0000010000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		BB0000010000003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -75,13 +64,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		33E0A03E2F4A3CA5002DC174 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		DD0000010000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -127,7 +109,6 @@
 			isa = PBXGroup;
 			children = (
 				CC0000010000001 /* EPCQRGenerator.app */,
-				33E0A0412F4A3CA5002DC174 /* EPCQRGeneratorTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -164,26 +145,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		33E0A0402F4A3CA5002DC174 /* EPCQRGeneratorTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 33E0A0472F4A3CA5002DC174 /* Build configuration list for PBXNativeTarget "EPCQRGeneratorTests" */;
-			buildPhases = (
-				33E0A03D2F4A3CA5002DC174 /* Sources */,
-				33E0A03E2F4A3CA5002DC174 /* Frameworks */,
-				33E0A03F2F4A3CA5002DC174 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				33E0A0462F4A3CA5002DC174 /* PBXTargetDependency */,
-			);
-			name = EPCQRGeneratorTests;
-			packageProductDependencies = (
-			);
-			productName = EPCQRGeneratorTests;
-			productReference = 33E0A0412F4A3CA5002DC174 /* EPCQRGeneratorTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
 		FF0000010000001 /* EPCQRGenerator */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = FF0000010000002 /* Build configuration list for PBXNativeTarget "EPCQRGenerator" */;
@@ -211,10 +172,6 @@
 				LastSwiftUpdateCheck = 2620;
 				LastUpgradeCheck = 2620;
 				TargetAttributes = {
-					33E0A0402F4A3CA5002DC174 = {
-						CreatedOnToolsVersion = 26.2;
-						TestTargetID = FF0000010000001;
-					};
 					FF0000010000001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
@@ -259,19 +216,11 @@
 			projectRoot = "";
 			targets = (
 				FF0000010000001 /* EPCQRGenerator */,
-				33E0A0402F4A3CA5002DC174 /* EPCQRGeneratorTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		33E0A03F2F4A3CA5002DC174 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		GG0000010000002 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -284,13 +233,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		33E0A03D2F4A3CA5002DC174 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		GG0000010000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -309,14 +251,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		33E0A0462F4A3CA5002DC174 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = FF0000010000001 /* EPCQRGenerator */;
-			targetProxy = 33E0A0452F4A3CA5002DC174 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		BB0000010000010 /* Localizable.strings */ = {
@@ -355,50 +289,6 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		33E0A0482F4A3CA5002DC174 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7S7838AZF5;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = daniel.trei.EPCQRGeneratorTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EPCQRGenerator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EPCQRGenerator";
-			};
-			name = Debug;
-		};
-		33E0A0492F4A3CA5002DC174 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 7S7838AZF5;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = daniel.trei.EPCQRGeneratorTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/EPCQRGenerator.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/EPCQRGenerator";
-			};
-			name = Release;
-		};
 		II0000010000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -534,7 +424,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = EPCQRGenerator/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "SEPA QR";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -546,7 +435,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epcqr.generator;
+				PRODUCT_BUNDLE_IDENTIFIER = com.datr.epcqr.generator;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -564,7 +453,6 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = EPCQRGenerator/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "SEPA QR";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -576,7 +464,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.epcqr.generator;
+				PRODUCT_BUNDLE_IDENTIFIER = com.datr.epcqr.generator;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -587,15 +475,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		33E0A0472F4A3CA5002DC174 /* Build configuration list for PBXNativeTarget "EPCQRGeneratorTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				33E0A0482F4A3CA5002DC174 /* Debug */,
-				33E0A0492F4A3CA5002DC174 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		FF0000010000002 /* Build configuration list for PBXNativeTarget "EPCQRGenerator" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
