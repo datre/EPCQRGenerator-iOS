@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Geen map";
 "drafts.search.prompt" = "Concepten zoeken";
 "drafts.search.no_results" = "Geen concepten gevonden";
+
+/* Synced from Android */
+"img.footer" = "Gegenereerd met EPC QR Code Generator";
+"img.header.subtitle" = "SEPA-overboeking";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

@@ -8,6 +8,7 @@
 import Foundation
 import UIKit
 import CoreImage
+import Vision
 
 struct EPCQRCodeGenerator {
     static func generateQRCode(from draft: PaymentDraft) -> UIImage? {
@@ -96,6 +97,48 @@ struct EPCQRCodeGenerator {
         return UIImage(cgImage: cgImage)
     }
     
+    // MARK: - QR Decoding
+
+    /// Decode the payload string from a QR code contained in a UIImage.
+    /// Uses the Vision framework — no external dependencies required.
+    static func decodeQRFromImage(_ image: UIImage) -> String? {
+        guard let cgImage = image.cgImage else { return nil }
+        var decoded: String?
+        let request = VNDetectBarcodesRequest { request, _ in
+            decoded = (request.results as? [VNBarcodeObservation])?
+                .first(where: { $0.symbology == .qr })?
+                .payloadStringValue
+        }
+        request.symbologies = [.qr]
+        try? VNImageRequestHandler(cgImage: cgImage, options: [:]).perform([request])
+        return decoded
+    }
+
+    /// Parse a 12-line EPC/SEPA string back into a PaymentDraft.
+    /// Returns nil if the string is not a valid EPC QR payload.
+    static func parseEPCString(_ epcString: String) -> PaymentDraft? {
+        let lines = epcString.components(separatedBy: "\n")
+            .map { $0.trimmingCharacters(in: CharacterSet(charactersIn: "\r")) }
+        guard lines.count >= 7,
+              lines[0] == "BCD",
+              lines.count > 3,
+              lines[3] == "SCT" else { return nil }
+
+        var draft = PaymentDraft()
+        draft.bic                    = lines.count > 4  ? lines[4]  : ""
+        draft.beneficiaryName        = lines.count > 5  ? lines[5]  : ""
+        draft.beneficiaryIBAN        = lines.count > 6  ? lines[6]  : ""
+        let rawAmount                = lines.count > 7  ? lines[7]  : ""
+        draft.amount                 = rawAmount.hasPrefix("EUR") ? String(rawAmount.dropFirst(3)) : ""
+        draft.purpose                = lines.count > 8  ? lines[8]  : ""
+        draft.structuredReference    = lines.count > 9  ? lines[9]  : ""
+        draft.unstructuredRemittance = lines.count > 10 ? lines[10] : ""
+        draft.information            = lines.count > 11 ? lines[11] : ""
+        return draft
+    }
+
+    // MARK: - Validation
+
     static func validateDraft(_ draft: PaymentDraft) -> [String] {
         var errors: [String] = []
         

@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Fără dosar";
 "drafts.search.prompt" = "Căutați schițe";
 "drafts.search.no_results" = "Nu s-au găsit schițe";
+
+/* Synced from Android */
+"img.footer" = "Generat cu EPC QR Code Generator";
+"img.header.subtitle" = "Transfer de credit SEPA";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Bez mapes";
 "drafts.search.prompt" = "Meklēt melnrakstus";
 "drafts.search.no_results" = "Melnraksti nav atrasti";
+
+/* Synced from Android */
+"img.footer" = "Ģenerēts ar EPC QR Code Generator";
+"img.header.subtitle" = "SEPA kredīta pārskaitījums";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

@@ -23,6 +23,7 @@ class DraftManager: ObservableObject {
 
     func addDraft(_ draft: PaymentDraft) {
         var newDraft = draft
+        newDraft.id = UUID()          // always a fresh identity so multiple saves never collide
         newDraft.createdAt = Date()
         newDraft.updatedAt = Date()
         drafts.insert(newDraft, at: 0)

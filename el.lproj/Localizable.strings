@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Χωρίς φάκελο";
 "drafts.search.prompt" = "Αναζήτηση προσχεδίων";
 "drafts.search.no_results" = "Δεν βρέθηκαν προσχέδια";
+
+/* Synced from Android */
+"img.footer" = "Δημιουργήθηκε με EPC QR Code Generator";
+"img.header.subtitle" = "SEPA πίστωση";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

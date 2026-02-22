@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "폴더 없음";
 "drafts.search.prompt" = "임시 저장 검색";
 "drafts.search.no_results" = "임시 저장을 찾을 수 없습니다";
+
+/* Synced from Android */
+"img.footer" = "EPC QR Code Generator로 생성";
+"img.header.subtitle" = "SEPA 신용 이체";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

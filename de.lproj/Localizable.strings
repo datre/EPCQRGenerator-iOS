@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Kein Ordner";
 "drafts.search.prompt" = "Entwürfe suchen";
 "drafts.search.no_results" = "Keine Entwürfe gefunden";
+
+/* Synced from Android */
+"img.footer" = "Erstellt mit EPC QR Code Generator";
+"img.header.subtitle" = "SEPA-Überweisung";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "QR-Code aus Bild importieren";
+"import.dialog.title" = "EPC QR-Code importieren";
+"import.error.load" = "Das ausgewählte Bild konnte nicht geladen werden";
+"import.error.no_qr" = "Kein QR-Code im ausgewählten Bild gefunden";
+"import.error.not_epc" = "Der QR-Code ist kein gültiger EPC-Zahlungs-QR-Code";
+"import.error.title" = "Import fehlgeschlagen";

@@ -210,10 +210,10 @@ struct QRCodeExportCard: View {
                 HStack(spacing: 8) {
                     Image(systemName: "qrcode")
                         .font(.system(size: 18, weight: .semibold))
-                    Text("EPC QR Code")
+                    Text(NSLocalizedString("img.header.title", comment: ""))
                         .font(.system(size: 20, weight: .bold))
                 }
-                Text("SEPA Credit Transfer")
+                Text(NSLocalizedString("img.header.subtitle", comment: ""))
                     .font(.system(size: 13))
                     .opacity(0.85)
             }
@@ -279,7 +279,7 @@ struct QRCodeExportCard: View {
             .background(Color.white)
 
             // Footer
-            Text("Generated with EPC QR Code Generator")
+            Text(NSLocalizedString("img.footer", comment: ""))
                 .font(.system(size: 11))
                 .foregroundColor(Color(red: 0.65, green: 0.65, blue: 0.65))
                 .frame(maxWidth: .infinity)

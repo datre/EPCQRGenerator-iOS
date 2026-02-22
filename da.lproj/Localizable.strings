@@ -114,3 +114,14 @@
 "drafts.move.no_folder" = "Ingen mappe";
 "drafts.search.prompt" = "Søg udkast";
 "drafts.search.no_results" = "Ingen udkast fundet";
+
+/* Synced from Android */
+"img.footer" = "Genereret med EPC QR Code Generator";
+"img.header.subtitle" = "SEPA-kreditoverførsel";
+"img.header.title" = "EPC QR Code";
+"import.button.hint" = "Import QR code from image";
+"import.dialog.title" = "Import EPC QR Code";
+"import.error.load" = "Could not load the selected image";
+"import.error.no_qr" = "No QR code found in the selected image";
+"import.error.not_epc" = "The QR code is not a valid EPC payment QR code";
+"import.error.title" = "Import Failed";

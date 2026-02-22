@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import PhotosUI
 
 struct SimplePaymentView: View {
     @EnvironmentObject var draftManager: DraftManager
@@ -15,6 +16,9 @@ struct SimplePaymentView: View {
     @State private var showingSaveDraft = false
     @State private var draftName = ""
     @State private var ibanFormatted = ""
+    @State private var showingImagePicker = false
+    @State private var importErrorMessage: String?
+    @State private var showingImportError = false
     
     var isIBANValid: Bool {
         IBANValidator.validate(draft.beneficiaryIBAN)
@@ -132,7 +136,21 @@ struct SimplePaymentView: View {
                         .cornerRadius(12)
                     }
                     .disabled(!canGenerateQR)
-                    
+
+                    Button(action: {
+                        showingImagePicker = true
+                    }) {
+                        HStack {
+                            Image(systemName: "qrcode.viewfinder")
+                            Text(NSLocalizedString("import.button.hint", comment: ""))
+                        }
+                        .frame(maxWidth: .infinity)
+                        .padding()
+                        .background(Color(UIColor.tertiarySystemGroupedBackground))
+                        .foregroundColor(Color(red: 0/255, green: 102/255, blue: 204/255))
+                        .cornerRadius(12)
+                    }
+
                     HStack(spacing: 12) {
                         Button(action: {
                             showingAdvanced = true
@@ -147,7 +165,7 @@ struct SimplePaymentView: View {
                             .foregroundColor(Color(red: 0/255, green: 102/255, blue: 204/255))
                             .cornerRadius(12)
                         }
-                        
+
                         Button(action: {
                             showingSaveDraft = true
                         }) {
@@ -180,6 +198,16 @@ struct SimplePaymentView: View {
                 AdvancedPaymentView(draft: $draft)
             }
         }
+        .sheet(isPresented: $showingImagePicker) {
+            QRImagePicker { image in
+                handleImportedImage(image)
+            }
+        }
+        .alert(NSLocalizedString("import.error.title", comment: ""), isPresented: $showingImportError) {
+            Button(NSLocalizedString("advanced.info.ok", comment: "")) { }
+        } message: {
+            Text(importErrorMessage ?? "")
+        }
         .alert(NSLocalizedString("simple.alert.save.title", comment: ""), isPresented: $showingSaveDraft) {
             TextField(NSLocalizedString("simple.alert.save.placeholder", comment: ""), text: $draftName)
             Button(NSLocalizedString("simple.alert.save.cancel", comment: ""), role: .cancel) { }
@@ -189,13 +217,66 @@ struct SimplePaymentView: View {
                 draftToSave.name = draftName.isEmpty ? defaultName : draftName
                 draftManager.addDraft(draftToSave)
                 draftName = ""
-                
+
                 // Show success feedback
                 let generator = UINotificationFeedbackGenerator()
                 generator.notificationOccurred(.success)
             }
         } message: {
             Text(NSLocalizedString("simple.alert.save.message", comment: ""))
+        }
+    }
+
+    // MARK: - Import helper
+
+    private func handleImportedImage(_ image: UIImage) {
+        guard let payload = EPCQRCodeGenerator.decodeQRFromImage(image) else {
+            importErrorMessage = NSLocalizedString("import.error.no_qr", comment: "")
+            showingImportError = true
+            return
+        }
+        guard let parsed = EPCQRCodeGenerator.parseEPCString(payload) else {
+            importErrorMessage = NSLocalizedString("import.error.not_epc", comment: "")
+            showingImportError = true
+            return
+        }
+        draft = parsed
+        ibanFormatted = parsed.beneficiaryIBAN
+    }
+}
+
+// MARK: - QR Image Picker
+
+struct QRImagePicker: UIViewControllerRepresentable {
+    let onImagePicked: (UIImage) -> Void
+
+    func makeUIViewController(context: Context) -> PHPickerViewController {
+        var config = PHPickerConfiguration()
+        config.filter = .images
+        config.selectionLimit = 1
+        let picker = PHPickerViewController(configuration: config)
+        picker.delegate = context.coordinator
+        return picker
+    }
+
+    func updateUIViewController(_ uiViewController: PHPickerViewController, context: Context) {}
+
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+
+    class Coordinator: NSObject, PHPickerViewControllerDelegate {
+        let parent: QRImagePicker
+        init(_ parent: QRImagePicker) { self.parent = parent }
+
+        func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
+            picker.dismiss(animated: true)
+            guard let result = results.first else { return }
+            result.itemProvider.loadObject(ofClass: UIImage.self) { object, _ in
+                DispatchQueue.main.async {
+                    if let image = object as? UIImage {
+                        self.parent.onImagePicked(image)
+                    }
+                }
+            }
         }
     }
 }
